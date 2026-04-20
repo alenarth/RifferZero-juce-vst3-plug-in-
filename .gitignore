@@ -1,0 +1,64 @@
+# ============================================
+# RIFFER ZERO — .gitignore
+# JUCE + C++ + Visual Studio + Windows
+# ============================================
+
+# Build outputs
+Builds/
+build/
+cmake-build-*/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ncb
+*.sdf
+*.opensdf
+ipch/
+x64/
+x86/
+Debug/
+Release/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.obj
+*.iobj
+*.ipdb
+
+# JUCE auto-generated files
+JuceLibraryCode/
+*.jucer.bak
+
+# VST3 build output
+*.vst3
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+CTestTestfile.cmake
+_deps/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
